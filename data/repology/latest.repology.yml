@@ -12,34 +12,6 @@
     - czchen@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.7
-  origversion: 0.5.7+dfsg-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - doc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.0
-  origversion: 0.5.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - python-apps-team@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: aur
   srcname: cppman
   binname: cppman
@@ -131,6 +103,34 @@
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: community
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.7
+  origversion: 0.5.7+dfsg-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - doc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.0
+  origversion: 0.5.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - python-apps-team@lists.alioth.debian.org
     - czchen@debian.org
   categories:
     - misc
@@ -283,6 +283,17 @@
     - xiaoyin_c@qq.com
   licenses:
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: cppman
+  visiblename: cppman
+  version: 0.5.9
+  origversion: null
+  status: outdated
+  summary: Terminal viewer for C++ 98/11/14 manual pages
+  maintainers:
+    - xiaoyin_c@qq.com
+  licenses:
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: cppman
   visiblename: cppman
@@ -309,7 +320,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: cppman
   binnames:
     - cppman
@@ -323,7 +334,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: cppman
   binnames:
     - cppman
@@ -551,9 +562,9 @@
   srcname: cppman
   binname: cppman
   visiblename: cppman
-  version: 0.6.0
-  origversion: 0.6.0_1
-  status: outdated
+  version: 0.6.3
+  origversion: 0.6.3_1
+  status: newest
   summary: C++ 98/11/14 manual pages for Linux
   maintainers:
     - orphan@voidlinux.org
