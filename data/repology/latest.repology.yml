@@ -1,14 +1,14 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: pardus_21
+  subrepo: main
   srcname: cppman
   binnames:
     - cppman
   visiblename: cppman
-  version: 0.5.9
-  origversion: 0.5.9+dfsg-2
+  version: 0.5.0
+  origversion: 0.5.0+dfsg1-1
   status: outdated
   maintainers:
-    - team+python@tracker.debian.org
+    - python-apps-team@lists.alioth.debian.org
     - czchen@debian.org
   categories:
     - misc
@@ -134,6 +134,20 @@
     - czchen@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.9
+  origversion: 0.5.9+dfsg-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: gentoo
   srcname: app-doc/cppman
   visiblename: app-doc/cppman
@@ -246,6 +260,20 @@
     - GPL-3
   categories:
     - app-doc
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.3
+  origversion: 0.5.3+dfsg1-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - universe/misc
 - repo: macports
   srcname: lang/cppman
   binname: cppman
@@ -305,22 +333,8 @@
     - xiaoyin_c@qq.com
   licenses:
     - GPL-3.0-only
-- repo: pardus_21
-  subrepo: main
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.0
-  origversion: 0.5.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - python-apps-team@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: cppman
   binnames:
     - cppman
@@ -334,7 +348,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: cppman
   binnames:
     - cppman
@@ -459,20 +473,6 @@
     - czchen@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.3
-  origversion: 0.5.3+dfsg1-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: cppman
@@ -557,6 +557,30 @@
     - czchen@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: cppman
+  binname: cppman
+  visiblename: cppman
+  version: 0.6.3
+  origversion: 0.6.3-1
+  status: newest
+  summary: C++ 98/11/14/17/20 manual pages for Linux, with source from cplusplus.com and cppreference.com.
+  maintainers:
+    - rubo@aur
+  licenses:
+    - GPL3
+- repo: vaur
+  srcname: cppman-git
+  binname: cppman-git
+  visiblename: cppman-git
+  version: 0.5.6.r5.ga3f3846
+  origversion: 0.5.6.r5.ga3f3846-1
+  status: rolling
+  summary: C++ 98/11/14/17/20 manual pages for Linux, with source from cplusplus.com and cppreference.com.
+  maintainers:
+    - riveronvenus@aur
+  licenses:
+    - GPL-3.0-only
 - repo: void_x86_64
   subrepo: x86_64
   srcname: cppman
