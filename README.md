@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,451 · **Forks**: 90 · **Open issues**: 117 · **Contributors**: 31
+- **Stars**: 1,450 · **Forks**: 90 · **Open issues**: 117 · **Contributors**: 31
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 2 | 0 | 1 | 1 | 0 | 12 |
-| 360d | 2026-01-04 | 2 | 2 | 1 | 3 | 2 | 19 |
-| last720d | 2025-01-09 | 4 | 7 | 1 | 6 | 4 | 36 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 2 | 0 | 1 | 1 | 0 | 12 |
+| 360d | 2026-01-05 | 2 | 2 | 1 | 3 | 2 | 19 |
+| last720d | 2025-01-10 | 4 | 7 | 1 | 6 | 4 | 36 |
 
 ## Release assets
 
@@ -70,21 +70,6 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [cppman-0.6.3-py3-none-any.whl](https://github.com/aitjcize/cppman/releases/download/v0.6.3/cppman-0.6.3-py3-none-any.whl) | 865.3 KiB | `other` |
 | [cppman-0.6.3.tar.gz](https://github.com/aitjcize/cppman/releases/download/v0.6.3/cppman-0.6.3.tar.gz) | 795.3 KiB | `native/unknown` |
-
-## Distribution status
-
-Reported by **45** distros on [repology.org](https://repology.org/project/cppman). **6** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.5.9` | ⚠️ outdated |
-| Debian 14 | `0.5.9` | ⚠️ outdated |
-| Debian 13 | `0.5.7` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.5.9` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.5.6` | ⚠️ outdated |
-| Homebrew | `0.6.3` | ✅ latest |
-| Nix unstable | `0.5.9` | ⚠️ outdated |
-| Void | `0.6.3` | ✅ latest |
 
 ## Improve this data
 
@@ -95,4 +80,4 @@ Install metadata for cppman lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:57:48Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:00:39Z._
