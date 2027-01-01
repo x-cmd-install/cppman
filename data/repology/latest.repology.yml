@@ -1,5 +1,33 @@
-- repo: pardus_21
-  subrepo: main
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.9
+  origversion: 0.5.9+dfsg-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
+- repo: deepin_25
+  subrepo: community
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.7
+  origversion: 0.5.7+dfsg-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - doc
+- repo: devuan_4_0
+  subrepo: chimaera/main
   srcname: cppman
   binnames:
     - cppman
@@ -106,48 +134,6 @@
     - czchen@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.7
-  origversion: 0.5.7+dfsg-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - doc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.0
-  origversion: 0.5.0+dfsg1-1
-  status: outdated
-  maintainers:
-    - python-apps-team@lists.alioth.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.9
-  origversion: 0.5.9+dfsg-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - misc
 - repo: gentoo
   srcname: app-doc/cppman
   visiblename: app-doc/cppman
@@ -204,6 +190,20 @@
     - czchen@debian.org
   categories:
     - misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.9
+  origversion: 0.5.9+dfsg-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - universe/misc
 - repo: liguros_stable
   srcname: app-doc/cppman
   visiblename: app-doc/cppman
@@ -260,20 +260,6 @@
     - GPL-3
   categories:
     - app-doc
-- repo: ubuntu_22_04
-  subrepo: jammy/universe
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.3
-  origversion: 0.5.3+dfsg1-1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - universe/misc
 - repo: macports
   srcname: lang/cppman
   binname: cppman
@@ -325,16 +311,30 @@
 - repo: nix_unstable
   srcname: cppman
   visiblename: cppman
-  version: 0.5.9
+  version: 0.6.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Terminal viewer for C++ 98/11/14 manual pages
   maintainers:
     - xiaoyin_c@qq.com
   licenses:
     - GPL-3.0-only
+- repo: pardus_21
+  subrepo: main
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.0
+  origversion: 0.5.0+dfsg1-1
+  status: outdated
+  maintainers:
+    - python-apps-team@lists.alioth.debian.org
+    - czchen@debian.org
+  categories:
+    - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: cppman
   binnames:
     - cppman
@@ -348,7 +348,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: cppman
   binnames:
     - cppman
@@ -473,6 +473,20 @@
     - czchen@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy/universe
+  srcname: cppman
+  binnames:
+    - cppman
+  visiblename: cppman
+  version: 0.5.3
+  origversion: 0.5.3+dfsg1-1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - czchen@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_24_04
   subrepo: noble/universe
   srcname: cppman
@@ -509,20 +523,6 @@
   visiblename: cppman
   version: 0.5.7
   origversion: 0.5.7+dfsg-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - czchen@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: cppman
-  binnames:
-    - cppman
-  visiblename: cppman
-  version: 0.5.9
-  origversion: 0.5.9+dfsg-2
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
